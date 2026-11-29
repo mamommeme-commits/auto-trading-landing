@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Trading Bot | Commodities Trading Bot on MT5 via Telegram</title>
+  <meta name="description" content="Auto Trading Bot (@Auto_Trading_2027_bot): Commodities trading bot on MT5 via Telegram, free trial and news alerts.">
+  <meta name="keywords" content="Auto Trading Bot, Auto_Trading_2027_bot, commodities trading bot, MT5 commodity bot, MT5, commodity trading, Telegram, USD news alerts, MT5 bot">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mamommeme-commits.github.io/auto-trading-landing/index-en.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Auto Trading Bot | Commodities Trading Bot on MT5 via Telegram">
+  <meta property="og:description" content="Auto Trading Bot (@Auto_Trading_2027_bot): free trial, USD news alerts, a step-by-step installation guide, and fast activation via Telegram.">
+  <meta property="og:url" content="https://mamommeme-commits.github.io/auto-trading-landing/">
+  <meta property="og:site_name" content="Auto Trading Bot">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auto Trading Bot | Commodities Trading Bot on MT5 via Telegram">
+  <meta name="twitter:description" content="Auto Trading Bot (@Auto_Trading_2027_bot): free trial, USD news alerts, a step-by-step installation guide, and easy activation via Telegram.">
+  <meta name="theme-color" content="#0b1220">
+  <style>
+    :root {
+      --bg: #0b1220;
+      --bg-soft: #121b2f;
+      --card: #16233d;
+      --text: #eef3ff;
+      --muted: #b9c7e6;
+      --gold: #d4a017;
+      --gold-2: #f0c75e;
+      --border: rgba(255,255,255,.08);
+      --ok: #35c26b;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+      --radius: 18px;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, "Segoe UI", sans-serif;
+      background: radial-gradient(1200px 500px at 50% -10%, rgba(212,160,23,.18), transparent 60%), var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    a { color: inherit; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(10px);
+      background: rgba(11,18,32,.75);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar .inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
+    .logo {
+      width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--gold), var(--gold-2)); color: #1a1400; font-size: 20px; font-weight: 900;
+    }
+    .nav { display: flex; gap: 18px; color: var(--muted); font-size: 14px; }
+    .nav a { text-decoration: none; }
+    .nav a:hover { color: var(--text); }
+    .lang-switch { display: flex; gap: 6px; align-items: center; }
+    .lang-switch a {
+      text-decoration: none; font-size: 13px; font-weight: 700;
+      padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .lang-switch a[aria-current="page"] { color: var(--gold-2); border-color: rgba(212,160,23,.4); background: rgba(212,160,23,.1); }
+    .lang-switch a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; border: 1px solid transparent;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, var(--gold), var(--gold-2)); color: #1a1400; }
+    .btn-secondary { background: transparent; border-color: var(--border); color: var(--text); }
+    .hero { padding: 72px 0 40px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 28px; align-items: stretch; }
+    .eyebrow {
+      display: inline-flex; padding: 6px 12px; border-radius: 999px; font-size: 13px; color: var(--gold-2);
+      background: rgba(212,160,23,.12); border: 1px solid rgba(212,160,23,.25); margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.25; margin: 0 0 16px; letter-spacing: -.02em; }
+    .lead { font-size: 18px; color: var(--muted); margin: 0 0 24px; max-width: 700px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .disclaimer { font-size: 13px; color: #c9d3e3; opacity: .9; }
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+    }
+    .hero-card { padding: 24px; }
+    .hero-card h2 { margin: 0 0 14px; font-size: 20px; }
+    .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .checklist li { display: flex; gap: 10px; align-items: flex-start; color: var(--muted); }
+    .check {
+      width: 22px; height: 22px; flex: 0 0 22px; border-radius: 50%; display: grid; place-items: center;
+      background: rgba(53,194,107,.15); color: var(--ok); font-size: 13px; margin-top: 2px;
+    }
+    section { padding: 34px 0; }
+    .section-title { font-size: clamp(26px, 3.5vw, 38px); margin: 0 0 10px; line-height: 1.3; }
+    .section-lead { color: var(--muted); margin: 0 0 24px; max-width: 760px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { padding: 22px; }
+    .card h3 { margin: 0 0 8px; font-size: 19px; }
+    .card p { margin: 0; color: var(--muted); }
+    .icon {
+      width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 14px;
+      background: rgba(212,160,23,.12); color: var(--gold-2); font-size: 22px;
+    }
+    .steps .card { position: relative; }
+    .step-num {
+      position: absolute; top: 18px; left: 18px; width: 30px; height: 30px; border-radius: 50%;
+      background: rgba(212,160,23,.18); color: var(--gold-2); display: grid; place-items: center; font-weight: 700; font-size: 14px;
+    }
+    .steps .card h3 { padding-left: 38px; }
+    .pricing { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+    .price { font-size: 42px; font-weight: 800; color: var(--gold-2); margin: 8px 0; line-height: 1.2; }
+    .price small { font-size: 16px; color: var(--muted); font-weight: 500; }
+    .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .list li { color: var(--muted); display: flex; gap: 10px; }
+    .list li::before { content: "✓"; color: var(--ok); font-weight: 700; }
+    .faq { display: grid; gap: 12px; }
+    details {
+      background: rgba(255,255,255,.02); border: 1px solid var(--border); border-radius: 14px; padding: 0 18px;
+    }
+    summary { cursor: pointer; padding: 16px 0; font-weight: 700; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    details p { margin: 0 0 16px; color: var(--muted); }
+    .cta {
+      padding: 30px; text-align: center;
+      background: linear-gradient(135deg, rgba(212,160,23,.16), rgba(255,255,255,.02));
+    }
+    .cta p { color: var(--muted); max-width: 700px; margin: 0 auto 20px; }
+    footer { padding: 30px 0 50px; color: #9fb0d1; font-size: 13px; }
+    footer .inner { border-top: 1px solid var(--border); padding-top: 20px; display: grid; gap: 8px; }
+    .muted-link { color: var(--gold-2); text-decoration: none; }
+    @media (max-width: 900px) {
+      .hero-grid, .pricing { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .nav { display: none; }
+    }
+    @media (max-width: 560px) {
+      .hero { padding-top: 48px; }
+      .btn { width: 100%; }
+      .hero-actions { flex-direction: column; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Auto Trading Bot - MT5 Commodities Trading Bot (@Auto_Trading_2027_bot)",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Telegram, MetaTrader 5",
+    "description": "A Telegram bot for MT5 commodities traders: free trial, USD news alerts, a step-by-step installation guide, and subscription management.",
+    "offers": {
+      "@type": "Offer",
+      "price": "5",
+      "priceCurrency": "USD",
+      "description": "7-day subscription - pay with USDT"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"What is this bot?","acceptedAnswer":{"@type":"Answer","text":"It is a Telegram bot that helps MT5 commodities traders manage subscriptions and activation, provides an EA file and recommended settings, USD news alerts, and a step-by-step installation guide."}},
+      {"@type":"Question","name":"Is there a free trial?","acceptedAnswer":{"@type":"Answer","text":"نعم، يحصل المستخدم على تجربة مجانية لكل حساب MT5 جديد يضيفه داخل البوت، وفق إعدادات البوت الحالية."}},
+      {"@type":"Question","name":"Does the bot guarantee profit?","acceptedAnswer":{"@type":"Answer","text":"لا. البوت أداة مساعدة للتداول، والتداول ينطوي على مخاطر وقد تخسر جزءًا من رأس المال أو كله. لا توجد نتائج مضمونة."}},
+      {"@type":"Question","name":"How do payment and activation work?","acceptedAnswer":{"@type":"Answer","text":"تختار الحساب وخطة الاشتراك داخل تيليجرام وتدفع عبر USDT (BEP20 أو TRC20). بعد تأكيد الدفع يتم تفعيل الاشتراك للحساب المرتبط."}},
+      {"@type":"Question","name":"Can I manage more than one MT5 account?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can add multiple MT5 accounts, each with its own subscription and activation."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container inner">
+      <a class="brand" href="#top" aria-label="Auto Trading Bot">
+        <span class="logo">Au</span>
+        <span>Auto Trading Bot</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language / اللغة">
+        <a href="./index.html" lang="ar" title="العربية">🇸🇦 AR</a>
+        <a href="./index-en.html" lang="en" title="English" aria-current="page">🇬🇧 EN</a>
+        <a href="./index-ru.html" lang="ru" title="Русский">🇷🇺 RU</a>
+        <a href="./index-zh.html" lang="zh" title="中文">🇨🇳 ZH</a>
+        <a href="./index-hi.html" lang="hi" title="हिन्दी">🇮🇳 HI</a>
+      </div>
+      <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">Start on Telegram</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Auto Trading Bot • @Auto_Trading_2027_bot • Commodities • MT5</div>
+          <h1>Auto Trading Bot — Commodities Trading Bot on MT5 via Telegram</h1>
+          <p class="lead">Auto Trading Bot (<a href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener" class="muted-link">@Auto_Trading_2027_bot</a>) helps you trade commodities and manage activation and subscriptions from inside Telegram: a free trial for every new account, USD news alerts, and a step-by-step installation guide.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">Try the bot free</a>
+            <a class="btn btn-secondary" href="#how">See how it works</a>
+          </div>
+          <p class="disclaimer">Note: trading involves risk. This tool is for assistance and does not guarantee profit.</p>
+        </div>
+        <aside class="panel hero-card" aria-label="Quick summary">
+          <h2>What you get</h2>
+          <ul class="checklist">
+            <li><span class="check">✓</span><span><strong>Free trial</strong> for every new MT5 account you add.</span></li>
+            <li><span class="check">✓</span><span><strong>USD news alerts</strong> for important events, before and during the news window.</span></li>
+            <li><span class="check">✓</span><span><strong>Trading bot file (EA)</strong> ready to use.</span></li>
+            <li><span class="check">✓</span><span><strong>Interactive installation guide</strong> inside the bot, step by step.</span></li>
+            <li><span class="check">✓</span><span><strong>Easy subscription</strong> with USDT (BEP20 / TRC20).</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <h2 class="section-title">Why this bot?</h2>
+        <p class="section-lead">Built for MT5 commodities traders who want a clear trial, fast activation, and practical assistant tools inside Telegram.</p>
+        <div class="grid-3">
+          <article class="panel card">
+            <div class="icon">⚡</div>
+            <h3>Trial before subscribing</h3>
+            <p>Start with a free trial on any new MT5 account to check whether the strategy suits you before paying.</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">📰</div>
+            <h3>USD news alerts</h3>
+            <p>Get alerts for important news affecting commodities so you are prepared during volatile periods.</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">📊</div>
+            <h3>Trade all commodities</h3>
+            <p>Use the bot on the various commodities available in MT5 and choose the ones that fit your strategy.</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">🧭</div>
+            <h3>Guided installation</h3>
+            <p>Commands and an interactive guide inside the bot explain installation, setup and verification step by step.</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">💳</div>
+            <h3>Simple subscription and activation</h3>
+            <p>Pay with USDT on BEP20 or TRC20, and the subscription is activated for the linked account after confirmation.</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">🌍</div>
+            <h3>Multilingual support</h3>
+            <p>The bot interface supports several languages, making it suitable for traders from different regions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <h2 class="section-title">How it works?</h2>
+        <p class="section-lead">Three simple steps to get started.</p>
+        <div class="grid-3 steps">
+          <article class="panel card">
+            <div class="step-num">1</div>
+            <h3>Open the bot</h3>
+            <p>Open Telegram and press Start to begin setup and choose your language.</p>
+          </article>
+          <article class="panel card">
+            <div class="step-num">2</div>
+            <h3>Add an MT5 account</h3>
+            <p>Enter your account number and server name. Every new account you add gets a free trial.</p>
+          </article>
+          <article class="panel card">
+            <div class="step-num">3</div>
+            <h3>Install and activate</h3>
+            <p>Download the EA file and settings, follow the installation guide, then activate your subscription when ready.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="panel pricing">
+          <div>
+            <h2 class="section-title">Simple, transparent subscription</h2>
+            <p class="section-lead" style="margin-bottom:10px;">A plan to get started, with the ability to manage more than one MT5 account.</p>
+            <div class="price">$5 <small>/ per 7 days</small></div>
+            <p style="color:var(--muted); margin-top:0;">Pay with USDT (BEP20 / TRC20) from inside Telegram.</p>
+            <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">See the subscription inside the bot</a>
+          </div>
+          <div>
+            <ul class="list">
+              <li>A licence key for the linked MT5 account</li>
+              <li>MT5 trading bot file (EA)</li>
+              <li>Important USD news alerts</li>
+              <li>Interactive installation guide and support via bot commands</li>
+              <li>Add multiple accounts, each with its own subscription</li>
+              <li>Partner/referral offers available under the terms inside the bot</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <h2 class="section-title">FAQ</h2>
+        <p class="section-lead">Quick answers before you start.</p>
+        <div class="faq">
+          <details>
+            <summary>What is this bot?</summary>
+            <p>It is a Telegram bot that helps MT5 commodities traders manage subscriptions and activation, provides an EA file and recommended settings, USD news alerts, and a step-by-step installation guide.</p>
+          </details>
+          <details>
+            <summary>Is there a free trial?</summary>
+            <p>Yes. You get a free trial for every new MT5 account you add inside the bot. Check the current details directly in the bot with the <code>/start</code> command.</p>
+          </details>
+          <details>
+            <summary>How do payment and activation work?</summary>
+            <p>You add an MT5 account, choose a subscription plan inside Telegram, and pay with USDT on BEP20 or TRC20. Once payment is confirmed, the subscription is activated for the linked account.</p>
+          </details>
+          <details>
+            <summary>Does the bot support news alerts?</summary>
+            <p>Yes. The bot provides alerts for the most important USD news to help you follow periods of market impact.</p>
+          </details>
+          <details>
+            <summary>Can I manage more than one MT5 account?</summary>
+            <p>Yes. You can add multiple MT5 accounts, each with its own subscription and activation.</p>
+          </details>
+          <details>
+            <summary>Does the bot guarantee profit?</summary>
+            <p>No. The bot is a trading assistant; trading commodities and forex involves risk and you may lose part or all of your capital. No results are guaranteed.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="panel cta">
+          <h2 class="section-title">Ready to try it?</h2>
+          <p>Start with a free trial on any new MT5 account and see how the bot works for yourself inside Telegram.</p>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">Open the bot on Telegram</a>
+            <a class="btn btn-secondary" href="https://t.me/MQL5AutoTradingChannel" target="_blank" rel="noopener">Join the updates channel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container inner">
+      <div><strong>Disclaimer:</strong> This site and the bot are for informational and operational assistance only and are not investment advice. Trading forex and commodities involves high risk and may result in loss of capital.</div>
+      <div>Contact and support: via the Telegram bot <a class="muted-link" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">@Auto_Trading_2027_bot</a> | Channel: <a class="muted-link" href="https://t.me/MQL5AutoTradingChannel" target="_blank" rel="noopener">@MQL5AutoTranigChannel</a></div>
+      <div><a class="muted-link" href="./risk-disclaimer-en.html">Risk disclosure and terms</a> | © 2026 Auto Trading Bot. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
