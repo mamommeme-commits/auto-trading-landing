@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Trading Bot | 通过 Telegram 在 MT5 上交易所有商品的机器人</title>
+  <meta name="description" content="Auto Trading Bot (@Auto_Trading_2027_bot): 通过 Telegram 在 MT5 上交易所有商品的机器人：免费试用和新闻提醒。">
+  <meta name="keywords" content="Auto Trading Bot, Auto_Trading_2027_bot, 商品交易机器人, MT5机器人, MT5, USD新闻提醒, 黄金EA, MT5 bot">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mamommeme-commits.github.io/auto-trading-landing/index-zh.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Auto Trading Bot | 通过 Telegram 在 MT5 上交易所有商品的机器人">
+  <meta property="og:description" content="Auto Trading Bot (@Auto_Trading_2027_bot)：免费试用、USD 新闻提醒、现成设置，可通过 Telegram 快速激活。">
+  <meta property="og:url" content="https://mamommeme-commits.github.io/auto-trading-landing/">
+  <meta property="og:site_name" content="Auto Trading Bot">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auto Trading Bot | 通过 Telegram 在 MT5 上交易所有商品的机器人">
+  <meta name="twitter:description" content="Auto Trading Bot (@Auto_Trading_2027_bot)：免费试用、USD 新闻提醒、现成设置，可通过 Telegram 轻松激活。">
+  <meta name="theme-color" content="#0b1220">
+  <style>
+    :root {
+      --bg: #0b1220;
+      --bg-soft: #121b2f;
+      --card: #16233d;
+      --text: #eef3ff;
+      --muted: #b9c7e6;
+      --gold: #d4a017;
+      --gold-2: #f0c75e;
+      --border: rgba(255,255,255,.08);
+      --ok: #35c26b;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+      --radius: 18px;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, "Segoe UI", sans-serif;
+      background: radial-gradient(1200px 500px at 50% -10%, rgba(212,160,23,.18), transparent 60%), var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    a { color: inherit; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(10px);
+      background: rgba(11,18,32,.75);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar .inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
+    .logo {
+      width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--gold), var(--gold-2)); color: #1a1400; font-size: 20px; font-weight: 900;
+    }
+    .nav { display: flex; gap: 18px; color: var(--muted); font-size: 14px; }
+    .nav a { text-decoration: none; }
+    .nav a:hover { color: var(--text); }
+    .lang-switch { display: flex; gap: 6px; align-items: center; }
+    .lang-switch a {
+      text-decoration: none; font-size: 13px; font-weight: 700;
+      padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .lang-switch a[aria-current="page"] { color: var(--gold-2); border-color: rgba(212,160,23,.4); background: rgba(212,160,23,.1); }
+    .lang-switch a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; border: 1px solid transparent;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, var(--gold), var(--gold-2)); color: #1a1400; }
+    .btn-secondary { background: transparent; border-color: var(--border); color: var(--text); }
+    .hero { padding: 72px 0 40px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 28px; align-items: stretch; }
+    .eyebrow {
+      display: inline-flex; padding: 6px 12px; border-radius: 999px; font-size: 13px; color: var(--gold-2);
+      background: rgba(212,160,23,.12); border: 1px solid rgba(212,160,23,.25); margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.25; margin: 0 0 16px; letter-spacing: -.02em; }
+    .lead { font-size: 18px; color: var(--muted); margin: 0 0 24px; max-width: 700px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .disclaimer { font-size: 13px; color: #c9d3e3; opacity: .9; }
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+    }
+    .hero-card { padding: 24px; }
+    .hero-card h2 { margin: 0 0 14px; font-size: 20px; }
+    .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .checklist li { display: flex; gap: 10px; align-items: flex-start; color: var(--muted); }
+    .check {
+      width: 22px; height: 22px; flex: 0 0 22px; border-radius: 50%; display: grid; place-items: center;
+      background: rgba(53,194,107,.15); color: var(--ok); font-size: 13px; margin-top: 2px;
+    }
+    section { padding: 34px 0; }
+    .section-title { font-size: clamp(26px, 3.5vw, 38px); margin: 0 0 10px; line-height: 1.3; }
+    .section-lead { color: var(--muted); margin: 0 0 24px; max-width: 760px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { padding: 22px; }
+    .card h3 { margin: 0 0 8px; font-size: 19px; }
+    .card p { margin: 0; color: var(--muted); }
+    .icon {
+      width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 14px;
+      background: rgba(212,160,23,.12); color: var(--gold-2); font-size: 22px;
+    }
+    .steps .card { position: relative; }
+    .step-num {
+      position: absolute; top: 18px; left: 18px; width: 30px; height: 30px; border-radius: 50%;
+      background: rgba(212,160,23,.18); color: var(--gold-2); display: grid; place-items: center; font-weight: 700; font-size: 14px;
+    }
+    .steps .card h3 { padding-left: 38px; }
+    .pricing { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+    .price { font-size: 42px; font-weight: 800; color: var(--gold-2); margin: 8px 0; line-height: 1.2; }
+    .price small { font-size: 16px; color: var(--muted); font-weight: 500; }
+    .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .list li { color: var(--muted); display: flex; gap: 10px; }
+    .list li::before { content: "✓"; color: var(--ok); font-weight: 700; }
+    .faq { display: grid; gap: 12px; }
+    details {
+      background: rgba(255,255,255,.02); border: 1px solid var(--border); border-radius: 14px; padding: 0 18px;
+    }
+    summary { cursor: pointer; padding: 16px 0; font-weight: 700; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    details p { margin: 0 0 16px; color: var(--muted); }
+    .cta {
+      padding: 30px; text-align: center;
+      background: linear-gradient(135deg, rgba(212,160,23,.16), rgba(255,255,255,.02));
+    }
+    .cta p { color: var(--muted); max-width: 700px; margin: 0 auto 20px; }
+    footer { padding: 30px 0 50px; color: #9fb0d1; font-size: 13px; }
+    footer .inner { border-top: 1px solid var(--border); padding-top: 20px; display: grid; gap: 8px; }
+    .muted-link { color: var(--gold-2); text-decoration: none; }
+    @media (max-width: 900px) {
+      .hero-grid, .pricing { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .nav { display: none; }
+    }
+    @media (max-width: 560px) {
+      .hero { padding-top: 48px; }
+      .btn { width: 100%; }
+      .hero-actions { flex-direction: column; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Auto Trading Bot - MT5 Gold Trading Bot (@Auto_Trading_2027_bot)",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Telegram, MetaTrader 5",
+    "description": "面向 MT5 交易者的 Telegram 机器人：免费试用、USD 新闻提醒、现成设置和订阅管理。",
+    "offers": {
+      "@type": "Offer",
+      "price": "5",
+      "priceCurrency": "USD",
+      "description": "7 天订阅 — 使用 USDT 支付"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"这个机器人是什么？","acceptedAnswer":{"@type":"Answer","text":"这是一款 Telegram 机器人，帮助 MT5 交易者管理订阅和激活、提供 EA 文件和推荐设置、USD 新闻提醒以及分步安装指南。它不是投资或财务建议，也不保证任何结果或利润。"}},
+      {"@type":"Question","name":"有免费试用吗？","acceptedAnswer":{"@type":"Answer","text":"有，用户可获得机器人中添加的第一个 MT5 账户的免费试用，具体以机器人当前设置为准。"}},
+      {"@type":"Question","name":"机器人保证盈利吗？","acceptedAnswer":{"@type":"Answer","text":"不保证。机器人只是交易辅助工具；交易有风险，您可能损失部分或全部资金。没有保证的结果。"}},
+      {"@type":"Question","name":"如何支付和激活？","acceptedAnswer":{"@type":"Answer","text":"在 Telegram 中选择账户和订阅方案，用 USDT（BEP20 或 TRC20）支付。付款确认后，订阅即对绑定账户生效。"}},
+      {"@type":"Question","name":"我可以管理多个 MT5 账户吗？","acceptedAnswer":{"@type":"Answer","text":"可以，您可以添加多个 MT5 账户，每个账户都有独立的订阅和激活。"}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container inner">
+      <a class="brand" href="#top" aria-label="Auto Trading Bot">
+        <span class="logo">Au</span>
+        <span>Auto Trading Bot</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#features">优势</a>
+        <a href="#how">工作原理</a>
+        <a href="#pricing">价格</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="lang-switch" aria-label="اللغة / Language">
+        <a href="./index.html" lang="ar" title="العربية">🇸🇦 AR</a>
+        <a href="./index-ru.html" lang="ru" title="Русский">🇷🇺 RU</a>
+        <a href="./index-zh.html" lang="zh" title="中文" aria-current="page">🇨🇳 ZH</a>
+        <a href="./index-hi.html" lang="hi" title="हिन्दी">🇮🇳 HI</a>
+      </div>
+      <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">在 Telegram 开始</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Auto Trading Bot • @Auto_Trading_2027_bot • 商品 • MT5</div>
+          <h1>Auto Trading Bot — 通过 Telegram 在 MT5 上交易所有商品（XAUUSD）的机器人</h1>
+          <p class="lead">Auto Trading Bot (<a href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener" class="muted-link">@Auto_Trading_2027_bot</a>) 帮助您在 Telegram 中交易商品并管理激活和订阅：首个账户免费试用、USD 新闻提醒、现成设置和分步安装指南。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">免费试用机器人</a>
+            <a class="btn btn-secondary" href="#how">查看工作原理</a>
+          </div>
+          <p class="disclaimer">注意：交易有风险，本工具仅作辅助，不保证盈利。</p>
+        </div>
+        <aside class="panel hero-card" aria-label="快速摘要">
+          <h2>您将获得什么？</h2>
+          <ul class="checklist">
+            <li><span class="check">✓</span><span><strong>免费试用</strong> 适用于您添加的第一个 MT5 账户。</span></li>
+            <li><span class="check">✓</span><span><strong>USD 新闻提醒</strong> 重要事件提醒，覆盖新闻时段前后。</span></li>
+            <li><span class="check">✓</span><span><strong>EA 文件 + 黄金设置（.set）</strong> 推荐配置。</span></li>
+            <li><span class="check">✓</span><span><strong>交互式安装指南</strong> 机器人内分步指导。</span></li>
+            <li><span class="check">✓</span><span><strong>简单订阅</strong> 通过 USDT（BEP20 / TRC20）支付。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <h2 class="section-title">为什么选择这个机器人？</h2>
+        <p class="section-lead">为 MT5 交易者打造，提供清晰体验、快速激活和 Telegram 内的实用辅助工具。</p>
+        <div class="grid-3">
+          <article class="panel card">
+            <div class="icon">⚡</div>
+            <h3>订阅前先试用</h3>
+            <p>从第一个 MT5 账户的免费试用开始，付款前先确认机器人适合您。</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">📰</div>
+            <h3>USD 新闻提醒</h3>
+            <p>接收影响黄金的重要新闻提醒，助您在波动时段做好准备。</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">⚙️</div>
+            <h3>现成的黄金设置</h3>
+            <p>获取推荐的黄金设置文件，可在 MT5 中轻松加载和应用。</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">🧭</div>
+            <h3>引导式安装</h3>
+            <p>机器人内的命令和交互指南分步骤说明安装、运行和验证流程。</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">💳</div>
+            <h3>简单的订阅与激活</h3>
+            <p>通过 BEP20 或 TRC20 网络的 USDT 支付，确认后订阅即对绑定账户生效。</p>
+          </article>
+          <article class="panel card">
+            <div class="icon">🌍</div>
+            <h3>多语言支持</h3>
+            <p>机器人界面支持多种语言，适合不同地区的交易者。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <h2 class="section-title">如何运作？</h2>
+        <p class="section-lead">三个简单步骤即可开始。</p>
+        <div class="grid-3 steps">
+          <article class="panel card">
+            <div class="step-num">1</div>
+            <h3>打开机器人</h3>
+            <p>进入 Telegram 点击 Start，开始设置并选择语言。</p>
+          </article>
+          <article class="panel card">
+            <div class="step-num">2</div>
+            <h3>添加 MT5 账户</h3>
+            <p>输入账号和服务器名称。第一个添加的账户可获得免费试用。</p>
+          </article>
+          <article class="panel card">
+            <div class="step-num">3</div>
+            <h3>安装并激活</h3>
+            <p>下载 EA 文件和设置，按照安装指南操作，准备好后激活订阅。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="panel pricing">
+          <div>
+            <h2 class="section-title">简单透明的订阅</h2>
+            <p class="section-lead" style="margin-bottom:10px;">适合入门的方案，可管理多个 MT5 账户。</p>
+            <div class="price">5$ <small>/ 每 7 天</small></div>
+            <p style="color:var(--muted); margin-top:0;">在 Telegram 内使用 USDT（BEP20 / TRC20）支付。</p>
+            <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">在机器人中查看订阅</a>
+          </div>
+          <div>
+            <ul class="list">
+              <li>绑定 MT5 账户的许可证密钥</li>
+              <li>EA 文件和推荐的黄金设置</li>
+              <li>重要的 USD 新闻提醒</li>
+              <li>交互式安装指南和机器人命令支持</li>
+              <li>可添加多个账户，每个账户独立订阅</li>
+              <li>合作伙伴/推荐优惠以机器人内条件为准</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <h2 class="section-title">常见问题</h2>
+        <p class="section-lead">开始前先看简短回答。</p>
+        <div class="faq">
+          <details>
+            <summary>这个机器人是什么？</summary>
+            <p>这是一款 Telegram 机器人，帮助 MT5 交易者管理订阅和激活、提供 EA 文件和推荐设置、USD 新闻提醒以及分步安装指南。它不是投资或财务建议，也不保证任何结果或利润。</p>
+          </details>
+          <details>
+            <summary>有免费试用吗？</summary>
+            <p>有，用户可获得机器人中添加的第一个 MT5 账户的免费试用。您可通过机器人内的 /start 命令查看当前详情。 <code>/start</code>.</p>
+          </details>
+          <details>
+            <summary>如何支付和激活？</summary>
+            <p>添加 MT5 账户后，在 Telegram 中选择订阅方案，通过 BEP20 或 TRC20 网络的 USDT 支付。付款确认后，订阅即对绑定账户生效。</p>
+          </details>
+          <details>
+            <summary>机器人支持新闻提醒吗？</summary>
+            <p>支持，机器人提供最重要的 USD 新闻提醒，帮助您关注市场受影响时段。</p>
+          </details>
+          <details>
+            <summary>我可以管理多个 MT5 账户吗？</summary>
+            <p>可以，您可以添加多个 MT5 账户，每个账户都有独立的订阅和激活。</p>
+          </details>
+          <details>
+            <summary>机器人保证盈利吗？</summary>
+            <p>不保证。机器人只是交易辅助工具；黄金和外汇交易有风险，您可能损失部分或全部资金。没有保证的结果。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="panel cta">
+          <h2 class="section-title">准备试用了吗？</h2>
+          <p>从第一个 MT5 账户的免费试用开始，在 Telegram 中亲自体验机器人的运作。</p>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">在 Telegram 打开机器人</a>
+            <a class="btn btn-secondary" href="https://t.me/MQL5AutoTradingChannel" target="_blank" rel="noopener">加入更新频道</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container inner">
+      <div><strong>免责声明：</strong> 本网站和机器人仅用于信息和运营辅助，不构成投资建议。外汇和黄金交易风险很高，可能导致资金损失。</div>
+      <div>联系与支持：通过 Telegram 机器人 <a class="muted-link" href="https://t.me/Auto_Trading_2027_bot" target="_blank" rel="noopener">@Auto_Trading_2027_bot</a> | 频道： <a class="muted-link" href="https://t.me/MQL5AutoTradingChannel" target="_blank" rel="noopener">@MQL5AutoTranigChannel</a></div>
+      <div><a class="muted-link" href="./risk-disclaimer.html">风险披露与条款</a> | © 2026 Auto Trading Bot。保留所有权利。</div>
+    </div>
+  </footer>
+</body>
+</html>
