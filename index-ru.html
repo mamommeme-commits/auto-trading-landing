@@ -159,7 +159,7 @@
       .hero-actions { flex-direction: column; }
     }
   </style>
-    <script type="application/ld+json">
+      <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -176,24 +176,66 @@
   "url": "https://mamommeme-commits.github.io/auto-trading-landing/",
   "image": "https://mamommeme-commits.github.io/auto-trading-landing/assets/og-cover.jpg",
   "screenshot": [
-    "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-overview.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-add-account.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-license-card.webp"
   ]
 }
   </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type":"Question","name":"Что это за бот?","acceptedAnswer":{"@type":"Answer","text":"Это Telegram-бот, который помогает трейдерам на MT5 управлять подпиской и активацией, предоставляет файл EA и рекомендуемые настройки, уведомления о новостях USD и пошаговое руководство по установке."}},
-      {"@type":"Question","name":"Есть ли бесплатная пробная версия?","acceptedAnswer":{"@type":"Answer","text":"Да, пользователь получает бесплатную пробную версию для каждого нового счёта MT5, добавленного в бот, согласно текущим настройкам бота."}},
-      {"@type":"Question","name":"Гарантирует ли бот прибыль?","acceptedAnswer":{"@type":"Answer","text":"Нет. Бот — лишь вспомогательный инструмент для торговли; торговля связана с риском, и вы можете потерять часть капитала или весь капитал. Гарантированных результатов нет."}},
-      {"@type":"Question","name":"Как происходит оплата и активация?","acceptedAnswer":{"@type":"Answer","text":"Вы выбираете счёт и план подписки внутри Telegram и оплачиваете в USDT (BEP20 или TRC20). После подтверждения оплаты подписка активируется для привязанного счёта."}},
-      {"@type":"Question","name":"Можно ли управлять несколькими счетами MT5?","acceptedAnswer":{"@type":"Answer","text":"Да, можно добавить несколько счетов MT5, и у каждого счёта своя подписка и активация."}}
-    ]
-  }
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что это за бот?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Это Telegram-бот, который помогает трейдерам на MT5 управлять подпиской и активацией, предоставляет файл EA и рекомендуемые настройки, уведомления о новостях USD и пошаговое руководство по установке."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Есть ли бесплатная пробная версия?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, пользователь получает бесплатную пробную версию для каждого нового счёта MT5, добавленного в бот, согласно текущим настройкам бота."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Гарантирует ли бот прибыль?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Бот — лишь вспомогательный инструмент для торговли; торговля связана с риском, и вы можете потерять часть капитала или весь капитал. Гарантированных результатов нет."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как происходит оплата и активация?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Вы выбираете счёт и план подписки внутри Telegram и оплачиваете в USDT (BEP20 или TRC20). После подтверждения оплаты подписка активируется для привязанного счёта."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли управлять несколькими счетами MT5?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, можно добавить несколько счетов MT5, и у каждого счёта своя подписка и активация."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Бот поддерживает все товары или только золото?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Бот поддерживает все товары на MT5, но пресет по умолчанию (Gold.set) настроен для золота (XAUUSD). Вы можете изменить настройки под свой товар."
+      }
+    }
+  ]
+}
   </script>
   <script type="application/ld+json">
 {
@@ -260,6 +302,7 @@
             <a class="btn btn-secondary" href="#how">Посмотреть, как это работает</a>
           </div>
           <p class="disclaimer">Внимание: торговля сопряжена с риском; инструмент служит для помощи и не гарантирует прибыль.</p>
+          <p class="disclaimer" id="default-preset-note" style="background:rgba(212,160,23,.10);border:1px solid rgba(212,160,23,.35);border-radius:12px;padding:10px 14px;">⚙️ Бот поддерживает все товары на MT5. Пресет по умолчанию (Gold.set) настроен для золота (XAUUSD); его можно изменить для других товаров.</p>
         </div>
         <aside class="panel hero-card" aria-label="Краткое резюме">
           <h2>Что вы получите?</h2>
@@ -390,6 +433,10 @@
             <summary>Гарантирует ли бот прибыль?</summary>
             <p>Нет. Бот — вспомогательный инструмент для торговли; торговля товарами и на валютном рынке сопряжена с риском, и вы можете потерять часть капитала или весь капитал. Гарантированных результатов нет.</p>
           </details>
+          <details>
+            <summary>Бот поддерживает все товары или только золото?</summary>
+            <p>Бот поддерживает все товары на MT5, но пресет по умолчанию (Gold.set) настроен для золота (XAUUSD). Вы можете изменить настройки под свой товар.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -409,10 +456,6 @@
       <div class="container">
         <h2 class="section-title">Скриншоты из бота</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px;align-items:start;">
-          <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
-            <img src="./assets/screen-overview.webp" alt="Обзор: что делает бот" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
-            <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">Обзор: что делает бот</figcaption>
-          </figure>
           <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
             <img src="./assets/screen-add-account.webp" alt="Добавление счёта MT5 и загрузка торгового файла" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
             <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">Добавление счёта MT5 и загрузка торгового файла</figcaption>

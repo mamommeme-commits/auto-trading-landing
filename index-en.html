@@ -159,7 +159,7 @@
       .hero-actions { flex-direction: column; }
     }
   </style>
-    <script type="application/ld+json">
+      <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -176,24 +176,66 @@
   "url": "https://mamommeme-commits.github.io/auto-trading-landing/",
   "image": "https://mamommeme-commits.github.io/auto-trading-landing/assets/og-cover.jpg",
   "screenshot": [
-    "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-overview.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-add-account.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-license-card.webp"
   ]
 }
   </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type":"Question","name":"What is this bot?","acceptedAnswer":{"@type":"Answer","text":"It is a Telegram bot that helps MT5 commodities traders manage subscriptions and activation, provides an EA file and recommended settings, USD news alerts, and a step-by-step installation guide."}},
-      {"@type":"Question","name":"Is there a free trial?","acceptedAnswer":{"@type":"Answer","text":"نعم، يحصل المستخدم على تجربة مجانية لكل حساب MT5 جديد يضيفه داخل البوت، وفق إعدادات البوت الحالية."}},
-      {"@type":"Question","name":"Does the bot guarantee profit?","acceptedAnswer":{"@type":"Answer","text":"لا. البوت أداة مساعدة للتداول، والتداول ينطوي على مخاطر وقد تخسر جزءًا من رأس المال أو كله. لا توجد نتائج مضمونة."}},
-      {"@type":"Question","name":"How do payment and activation work?","acceptedAnswer":{"@type":"Answer","text":"تختار الحساب وخطة الاشتراك داخل تيليجرام وتدفع عبر USDT (BEP20 أو TRC20). بعد تأكيد الدفع يتم تفعيل الاشتراك للحساب المرتبط."}},
-      {"@type":"Question","name":"Can I manage more than one MT5 account?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can add multiple MT5 accounts, each with its own subscription and activation."}}
-    ]
-  }
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is this bot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a Telegram bot that helps MT5 commodities traders manage subscriptions and activation, provides an EA file and recommended settings, USD news alerts, and a step-by-step installation guide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a free trial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم، يحصل المستخدم على تجربة مجانية لكل حساب MT5 جديد يضيفه داخل البوت، وفق إعدادات البوت الحالية."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the bot guarantee profit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "لا. البوت أداة مساعدة للتداول، والتداول ينطوي على مخاطر وقد تخسر جزءًا من رأس المال أو كله. لا توجد نتائج مضمونة."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do payment and activation work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "تختار الحساب وخطة الاشتراك داخل تيليجرام وتدفع عبر USDT (BEP20 أو TRC20). بعد تأكيد الدفع يتم تفعيل الاشتراك للحساب المرتبط."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I manage more than one MT5 account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can add multiple MT5 accounts, each with its own subscription and activation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the bot support all commodities or only gold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The bot supports all commodities on MT5, but the default preset (Gold.set) is tuned for gold (XAUUSD). You can adjust the settings for the commodity you trade."
+      }
+    }
+  ]
+}
   </script>
   <script type="application/ld+json">
 {
@@ -260,6 +302,7 @@
             <a class="btn btn-secondary" href="#how">See how it works</a>
           </div>
           <p class="disclaimer">Note: trading involves risk. This tool is for assistance and does not guarantee profit.</p>
+          <p class="disclaimer" id="default-preset-note" style="background:rgba(212,160,23,.10);border:1px solid rgba(212,160,23,.35);border-radius:12px;padding:10px 14px;">⚙️ The bot supports all commodities on MT5. The default preset (Gold.set) is tuned for gold (XAUUSD); you can adjust it for other commodities.</p>
         </div>
         <aside class="panel hero-card" aria-label="Quick summary">
           <h2>What you get</h2>
@@ -390,6 +433,10 @@
             <summary>Does the bot guarantee profit?</summary>
             <p>No. The bot is a trading assistant; trading commodities and forex involves risk and you may lose part or all of your capital. No results are guaranteed.</p>
           </details>
+          <details>
+            <summary>Does the bot support all commodities or only gold?</summary>
+            <p>The bot supports all commodities on MT5, but the default preset (Gold.set) is tuned for gold (XAUUSD). You can adjust the settings for the commodity you trade.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -409,10 +456,6 @@
       <div class="container">
         <h2 class="section-title">Screenshots from inside the bot</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px;align-items:start;">
-          <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
-            <img src="./assets/screen-overview.webp" alt="Overview: what the bot does" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
-            <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">Overview: what the bot does</figcaption>
-          </figure>
           <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
             <img src="./assets/screen-add-account.webp" alt="Add an MT5 account and download the trading file" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
             <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">Add an MT5 account and download the trading file</figcaption>

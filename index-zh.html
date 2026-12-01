@@ -159,7 +159,7 @@
       .hero-actions { flex-direction: column; }
     }
   </style>
-    <script type="application/ld+json">
+      <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -176,24 +176,66 @@
   "url": "https://mamommeme-commits.github.io/auto-trading-landing/",
   "image": "https://mamommeme-commits.github.io/auto-trading-landing/assets/og-cover.jpg",
   "screenshot": [
-    "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-overview.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-add-account.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-license-card.webp"
   ]
 }
   </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type":"Question","name":"这个机器人是什么？","acceptedAnswer":{"@type":"Answer","text":"这是一款 Telegram 机器人，帮助 MT5 交易者管理订阅和激活、提供 EA 文件和推荐设置、USD 新闻提醒以及分步安装指南。它不是投资或财务建议，也不保证任何结果或利润。"}},
-      {"@type":"Question","name":"有免费试用吗？","acceptedAnswer":{"@type":"Answer","text":"有，您添加的每个新 MT5 账户都可获得免费试用，具体以机器人当前设置为准。"}},
-      {"@type":"Question","name":"机器人保证盈利吗？","acceptedAnswer":{"@type":"Answer","text":"不保证。机器人只是交易辅助工具；交易有风险，您可能损失部分或全部资金。没有保证的结果。"}},
-      {"@type":"Question","name":"如何支付和激活？","acceptedAnswer":{"@type":"Answer","text":"在 Telegram 中选择账户和订阅方案，用 USDT（BEP20 或 TRC20）支付。付款确认后，订阅即对绑定账户生效。"}},
-      {"@type":"Question","name":"我可以管理多个 MT5 账户吗？","acceptedAnswer":{"@type":"Answer","text":"可以，您可以添加多个 MT5 账户，每个账户都有独立的订阅和激活。"}}
-    ]
-  }
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "这个机器人是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "这是一款 Telegram 机器人，帮助 MT5 交易者管理订阅和激活、提供 EA 文件和推荐设置、USD 新闻提醒以及分步安装指南。它不是投资或财务建议，也不保证任何结果或利润。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "有免费试用吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有，您添加的每个新 MT5 账户都可获得免费试用，具体以机器人当前设置为准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "机器人保证盈利吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不保证。机器人只是交易辅助工具；交易有风险，您可能损失部分或全部资金。没有保证的结果。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何支付和激活？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在 Telegram 中选择账户和订阅方案，用 USDT（BEP20 或 TRC20）支付。付款确认后，订阅即对绑定账户生效。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我可以管理多个 MT5 账户吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，您可以添加多个 MT5 账户，每个账户都有独立的订阅和激活。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "机器人支持所有商品还是只支持黄金？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "机器人支持 MT5 上的所有商品，但默认参数 (Gold.set) 针对黄金 (XAUUSD) 调整。你可以根据所交易的商品修改设置。"
+      }
+    }
+  ]
+}
   </script>
   <script type="application/ld+json">
 {
@@ -260,6 +302,7 @@
             <a class="btn btn-secondary" href="#how">查看工作原理</a>
           </div>
           <p class="disclaimer">注意：交易有风险，本工具仅作辅助，不保证盈利。</p>
+          <p class="disclaimer" id="default-preset-note" style="background:rgba(212,160,23,.10);border:1px solid rgba(212,160,23,.35);border-radius:12px;padding:10px 14px;">⚙️ 机器人支持 MT5 上的所有商品。默认参数 (Gold.set) 针对黄金 (XAUUSD) 调整，可修改后用于其他商品。</p>
         </div>
         <aside class="panel hero-card" aria-label="快速摘要">
           <h2>您将获得什么？</h2>
@@ -390,6 +433,10 @@
             <summary>机器人保证盈利吗？</summary>
             <p>不保证。机器人只是交易辅助工具；商品和外汇交易有风险，您可能损失部分或全部资金。没有保证的结果。</p>
           </details>
+          <details>
+            <summary>机器人支持所有商品还是只支持黄金？</summary>
+            <p>机器人支持 MT5 上的所有商品，但默认参数 (Gold.set) 针对黄金 (XAUUSD) 调整。你可以根据所交易的商品修改设置。</p>
+          </details>
         </div>
       </div>
     </section>
@@ -409,10 +456,6 @@
       <div class="container">
         <h2 class="section-title">机器人内部截图</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px;align-items:start;">
-          <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
-            <img src="./assets/screen-overview.webp" alt="概览：机器人能做什么" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
-            <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">概览：机器人能做什么</figcaption>
-          </figure>
           <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
             <img src="./assets/screen-add-account.webp" alt="添加 MT5 账户并下载交易文件" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
             <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">添加 MT5 账户并下载交易文件</figcaption>

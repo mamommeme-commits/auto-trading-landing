@@ -159,7 +159,7 @@
       .hero-actions { flex-direction: column; }
     }
   </style>
-    <script type="application/ld+json">
+      <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -176,24 +176,66 @@
   "url": "https://mamommeme-commits.github.io/auto-trading-landing/",
   "image": "https://mamommeme-commits.github.io/auto-trading-landing/assets/og-cover.jpg",
   "screenshot": [
-    "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-overview.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-add-account.webp",
     "https://mamommeme-commits.github.io/auto-trading-landing/assets/screen-license-card.webp"
   ]
 }
   </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type":"Question","name":"ما هو هذا البوت؟","acceptedAnswer":{"@type":"Answer","text":"هو بوت تيليجرام يساعد متداولي جميع السلع على MT5 في إدارة الاشتراك والتفعيل، وتقديم ملف EA والإعدادات الموصى بها، وتنبيهات أخبار USD، ودليل تثبيت خطوة بخطوة."}},
-      {"@type":"Question","name":"هل توجد تجربة مجانية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، يحصل المستخدم على تجربة مجانية لكل حساب MT5 جديد يضيفه داخل البوت، وفق إعدادات البوت الحالية."}},
-      {"@type":"Question","name":"هل البوت يضمن الربح؟","acceptedAnswer":{"@type":"Answer","text":"لا. البوت أداة مساعدة للتداول، والتداول ينطوي على مخاطر وقد تخسر جزءًا من رأس المال أو كله. لا توجد نتائج مضمونة."}},
-      {"@type":"Question","name":"كيف يتم الدفع والتفعيل؟","acceptedAnswer":{"@type":"Answer","text":"تختار الحساب وخطة الاشتراك داخل تيليجرام وتدفع عبر USDT (BEP20 أو TRC20). بعد تأكيد الدفع يتم تفعيل الاشتراك للحساب المرتبط."}},
-      {"@type":"Question","name":"هل يمكنني إدارة أكثر من حساب MT5؟","acceptedAnswer":{"@type":"Answer","text":"نعم، يمكنك إضافة أكثر من حساب MT5، ولكل حساب اشتراك وتفعيل مستقل."}}
-    ]
-  }
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ما هو هذا البوت؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "هو بوت تيليجرام يساعد متداولي جميع السلع على MT5 في إدارة الاشتراك والتفعيل، وتقديم ملف EA والإعدادات الموصى بها، وتنبيهات أخبار USD، ودليل تثبيت خطوة بخطوة."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل توجد تجربة مجانية؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم، يحصل المستخدم على تجربة مجانية لكل حساب MT5 جديد يضيفه داخل البوت، وفق إعدادات البوت الحالية."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل البوت يضمن الربح؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "لا. البوت أداة مساعدة للتداول، والتداول ينطوي على مخاطر وقد تخسر جزءًا من رأس المال أو كله. لا توجد نتائج مضمونة."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كيف يتم الدفع والتفعيل؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "تختار الحساب وخطة الاشتراك داخل تيليجرام وتدفع عبر USDT (BEP20 أو TRC20). بعد تأكيد الدفع يتم تفعيل الاشتراك للحساب المرتبط."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يمكنني إدارة أكثر من حساب MT5؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم، يمكنك إضافة أكثر من حساب MT5، ولكل حساب اشتراك وتفعيل مستقل."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يدعم البوت جميع السلع أم الذهب فقط؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "يدعم البوت جميع السلع على MT5، لكن الإعدادات الافتراضية (Gold.set) مضبوطة لتداول الذهب (XAUUSD). يمكنك تعديل الإعدادات لتناسب السلعة التي تتداولها."
+      }
+    }
+  ]
+}
   </script>
   <script type="application/ld+json">
 {
@@ -260,6 +302,7 @@
             <a class="btn btn-secondary" href="#how">شاهد كيف يعمل</a>
           </div>
           <p class="disclaimer">تنبيه: التداول ينطوي على مخاطر، والأداة للمساعدة ولا تضمن الربح.</p>
+          <p class="disclaimer" id="default-preset-note" style="background:rgba(212,160,23,.10);border:1px solid rgba(212,160,23,.35);border-radius:12px;padding:10px 14px;">⚙️ يدعم البوت جميع السلع على MT5. الإعدادات الافتراضية (Gold.set) مضبوطة لتداول الذهب (XAUUSD)، ويمكنك تعديلها لبقية السلع.</p>
         </div>
         <aside class="panel hero-card" aria-label="ملخص سريع">
           <h2>ماذا ستحصل عليه؟</h2>
@@ -390,6 +433,10 @@
             <summary>هل البوت يضمن الربح؟</summary>
             <p>لا. البوت أداة مساعدة للتداول، والتداول في السلع وأسواق الفوركس ينطوي على مخاطر وقد تخسر جزءًا من رأس المال أو كله. لا توجد نتائج مضمونة.</p>
           </details>
+          <details>
+            <summary>هل يدعم البوت جميع السلع أم الذهب فقط؟</summary>
+            <p>يدعم البوت جميع السلع على MT5، لكن الإعدادات الافتراضية (Gold.set) مضبوطة لتداول الذهب (XAUUSD). يمكنك تعديل الإعدادات لتناسب السلعة التي تتداولها.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -409,10 +456,6 @@
       <div class="container">
         <h2 class="section-title">لقطات من داخل البوت</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px;align-items:start;">
-          <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
-            <img src="./assets/screen-overview.webp" alt="نظرة عامة: ماذا يفعل البوت" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
-            <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">نظرة عامة: ماذا يفعل البوت</figcaption>
-          </figure>
           <figure style="margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
             <img src="./assets/screen-add-account.webp" alt="إضافة حساب MT5 وتحميل ملف التداول" width="720" height="1600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;">
             <figcaption style="padding:10px 14px;color:var(--muted);font-size:14px;">إضافة حساب MT5 وتحميل ملف التداول</figcaption>
