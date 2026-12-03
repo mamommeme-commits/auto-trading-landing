@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://mamommeme-commits.github.io/auto-trading-landing/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://mamommeme-commits.github.io/auto-trading-landing/assets/video-thumb.jpg</video:thumbnail_loc>
+      <video:title>super AI trading</video:title>
+      <video:description>Arabic demo of the Auto Trading Bot on MT5 via Telegram: adding an MT5 account, free trial, and subscription activation.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/nAAPzOXkJVM</video:player_loc>
+      <video:publication_date>2026-11-29T15:35:16+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+</urlset>
