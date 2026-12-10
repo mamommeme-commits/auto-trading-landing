@@ -158,6 +158,12 @@
       .btn { width: 100%; }
       .hero-actions { flex-direction: column; }
     }
+
+    .video-facade{position:relative;display:block;width:100%;height:100%;padding:0;margin:0;border:0;background:#000;cursor:pointer;overflow:hidden}
+    .video-facade img{width:100%;height:100%;object-fit:cover;display:block;opacity:.88;transition:opacity .2s}
+    .video-facade:hover img,.video-facade:focus-visible img{opacity:1}
+    .video-facade .play{position:absolute;inset:0;display:grid;place-items:center;font-size:56px;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.7);pointer-events:none}
+    .video-facade:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   </style>
       <script type="application/ld+json">
 {
@@ -447,7 +453,10 @@
         <h2 class="section-title">See the bot in action</h2>
         <p style="text-align:center;max-width:660px;margin:0 auto 18px;color:var(--muted);">A quick look inside Telegram: add an MT5 account, start the free trial, and activate your subscription.</p>
         <div style="max-width:340px;margin:0 auto;aspect-ratio:9/16;border-radius:20px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);background:#000;">
-          <iframe src="https://www.youtube.com/embed/nAAPzOXkJVM" title="Auto Trading Bot demo on MT5" style="width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <button class="video-facade" type="button" data-video="nAAPzOXkJVM" aria-label="Auto Trading Bot demo on MT5">
+            <img src="./assets/video-thumb-demo.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+            <span class="play" aria-hidden="true">▶</span>
+          </button>
         </div>
         <p style="text-align:center;margin-top:12px;"><a class="muted-link" href="https://youtube.com/shorts/nAAPzOXkJVM" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
       </div>
@@ -458,7 +467,10 @@
         <h2 class="section-title">Step-by-step tutorial</h2>
         <p style="text-align:center;max-width:660px;margin:0 auto 18px;color:var(--muted);">A tutorial video covering EA installation on MT5, adding your account to the bot, and starting to trade safely.</p>
         <div style="max-width:340px;margin:0 auto;aspect-ratio:9/16;border-radius:20px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);background:#000;">
-          <iframe src="https://www.youtube.com/embed/k1V3LL8sO0w" title="Tutorial: installing the EA and trading with the Auto Trading Bot" style="width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <button class="video-facade" type="button" data-video="k1V3LL8sO0w" aria-label="Tutorial: installing the EA and trading with the Auto Trading Bot">
+            <img src="./assets/video-thumb-tutorial.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
+            <span class="play" aria-hidden="true">▶</span>
+          </button>
         </div>
         <p style="text-align:center;margin-top:12px;"><a class="muted-link" href="https://youtube.com/shorts/k1V3LL8sO0w" target="_blank" rel="noopener">Watch the video on YouTube ↗</a></p>
       </div>
@@ -517,5 +529,20 @@
       <div><a class="muted-link" href="#verified-results">Verified results</a> | <a class="muted-link" href="./risk-disclaimer-en.html">Risk disclosure and terms</a> | © 2026 Auto Trading Bot. All rights reserved.</div>
     </div>
   </footer>
+<script>
+document.querySelectorAll('.video-facade').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var id=btn.getAttribute('data-video');
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+    f.title=btn.getAttribute('aria-label')||'YouTube video';
+    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    f.allowFullscreen=true;
+    f.style.cssText='width:100%;height:100%;border:0';
+    btn.replaceWith(f);
+  });
+});
+</script>
 </body>
 </html>
